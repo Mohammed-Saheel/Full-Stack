@@ -1,0 +1,12 @@
+# Digital Clock Project
+
+## Description
+A simple digital clock built using HTML, CSS, and JavaScript that displays the current time in HH:MM AM/PM format.
+
+## How to Run
+Open index.html in any modern web browser.
+
+## Technologies Used
+- HTML
+- CSS
+- JavaScript

@@ -1,0 +1,47 @@
+<svg viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg">
+  <!-- Outer decorative circle -->
+  <circle cx="100" cy="100" r="95" stroke="black" stroke-width="1.5" fill="none"/>
+  
+  <!-- Top flourishes -->
+  <path d="M40 50 Q30 40 35 30 Q45 25 50 35" stroke="black" stroke-width="1.5" fill="none" stroke-linecap="round"/>
+  <path d="M160 50 Q170 40 165 30 Q155 25 150 35" stroke="black" stroke-width="1.5" fill="none" stroke-linecap="round"/>
+  
+  <!-- Left leaf -->
+  <path d="M55 45 Q50 35 60 30 Q68 35 65 45" stroke="black" stroke-width="1.5" fill="none" stroke-linecap="round"/>
+  
+  <!-- Right leaf -->
+  <path d="M145 45 Q150 35 140 30 Q132 35 135 45" stroke="black" stroke-width="1.5" fill="none" stroke-linecap="round"/>
+  
+  <!-- Center top ornament - wheat/grain -->
+  <g transform="translate(100, 50)">
+    <path d="M-5 10 Q-5 0 0 -5" stroke="black" stroke-width="1.2" fill="none" stroke-linecap="round"/>
+    <path d="M0 10 Q0 0 0 -8" stroke="black" stroke-width="1.2" fill="none" stroke-linecap="round"/>
+    <path d="M5 10 Q5 0 0 -5" stroke="black" stroke-width="1.2" fill="none" stroke-linecap="round"/>
+    <circle cx="-4" cy="-6" r="1.5" fill="black"/>
+    <circle cx="0" cy="-10" r="1.5" fill="black"/>
+    <circle cx="4" cy="-6" r="1.5" fill="black"/>
+  </g>
+  
+  <!-- Main text NAWRANG -->
+  <text x="100" y="110" font-family="Georgia, serif" font-size="22" font-weight="600" fill="black" text-anchor="middle" letter-spacing="1.5">NAWRANG</text>
+  
+  <!-- Subtitle -->
+  <text x="100" y="132" font-family="Georgia, serif" font-size="8" font-weight="400" fill="black" text-anchor="middle" letter-spacing="0.8">MADE FRESH EVERYDAY</text>
+  
+  <!-- Bottom flourishes -->
+  <path d="M40 160 Q30 170 35 180 Q45 185 50 175" stroke="black" stroke-width="1.5" fill="none" stroke-linecap="round"/>
+  <path d="M160 160 Q170 170 165 180 Q155 185 150 175" stroke="black" stroke-width="1.5" fill="none" stroke-linecap="round"/>
+  
+  <!-- Bottom left spiral -->
+  <circle cx="60" cy="155" r="5" stroke="black" stroke-width="1" fill="none"/>
+  
+  <!-- Bottom center decorative element -->
+  <path d="M95 150 L100 160 L105 150" stroke="black" stroke-width="1.5" fill="none" stroke-linecap="round"/>
+  
+  <!-- Bottom right spiral -->
+  <circle cx="140" cy="155" r="5" stroke="black" stroke-width="1" fill="none"/>
+  
+  <!-- Corner accents -->
+  <circle cx="25" cy="100" r="3" stroke="black" stroke-width="1" fill="none" opacity="0.5"/>
+  <circle cx="175" cy="100" r="3" stroke="black" stroke-width="1" fill="none" opacity="0.5"/>
+</svg>
